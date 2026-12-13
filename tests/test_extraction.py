@@ -42,8 +42,8 @@ def test_missing_pdf_is_logged_and_returns_no_pages(tmp_path):
 
 
 def test_document_id_is_stable():
-    assert make_document_id("data/raw/drawings/M600.pdf") == make_document_id(
-        "data/raw/drawings/M600.pdf"
+    assert make_document_id("data/raw/drawings/M600_HVAC_Schedules.pdf") == make_document_id(
+        "data/raw/drawings/M600_HVAC_Schedules.pdf"
     )
 
 

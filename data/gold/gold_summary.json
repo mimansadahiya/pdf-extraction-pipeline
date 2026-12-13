@@ -6,99 +6,99 @@
   "key_spec_lines": 903,
   "register_status": [
     {
-      "document_id": "DOC-428F9568DC93",
-      "source_file": "UFGS 03 01 00.pdf",
-      "source_path": "data/raw/specifications/concrete/UFGS 03 01 00.pdf",
+      "document_id": "DOC-6C4B4CB662F8",
+      "source_file": "UFGS_03_01_00_Rehabilitation_of_Concrete.pdf",
+      "source_path": "data/raw/specifications/concrete/UFGS_03_01_00_Rehabilitation_of_Concrete.pdf",
       "status": "items_extracted",
       "page_number": 9,
       "evidence": "SD item lines extracted",
       "submittal_item_count": 33
     },
     {
-      "document_id": "DOC-D332BCD0EDA4",
-      "source_file": "UFGS 03 30 00.pdf",
-      "source_path": "data/raw/specifications/concrete/UFGS 03 30 00.pdf",
+      "document_id": "DOC-28F5E0A94C76",
+      "source_file": "UFGS_03_30_00_Cast_In_Place_Concrete.pdf",
+      "source_path": "data/raw/specifications/concrete/UFGS_03_30_00_Cast_In_Place_Concrete.pdf",
       "status": "items_extracted",
       "page_number": 15,
       "evidence": "SD item lines extracted",
       "submittal_item_count": 95
     },
     {
-      "document_id": "DOC-EE064DC7E291",
-      "source_file": "UFGS 26 12 19.pdf",
-      "source_path": "data/raw/specifications/electrical/UFGS 26 12 19.pdf",
+      "document_id": "DOC-9FE201560874",
+      "source_file": "UFGS_26_12_19_Pad_Mounted_Liquid_Filled_Medium_Voltage_Transformers.pdf",
+      "source_path": "data/raw/specifications/electrical/UFGS_26_12_19_Pad_Mounted_Liquid_Filled_Medium_Voltage_Transformers.pdf",
       "status": "items_extracted",
       "page_number": 10,
       "evidence": "SD item lines extracted",
       "submittal_item_count": 50
     },
     {
-      "document_id": "DOC-0DFC8E50C5F7",
-      "source_file": "UFGS 26 23 00.pdf",
-      "source_path": "data/raw/specifications/electrical/UFGS 26 23 00.pdf",
+      "document_id": "DOC-9DA67A095D8A",
+      "source_file": "UFGS_26_23_00_Low_Voltage_Switchgear.pdf",
+      "source_path": "data/raw/specifications/electrical/UFGS_26_23_00_Low_Voltage_Switchgear.pdf",
       "status": "items_extracted",
       "page_number": 8,
       "evidence": "SD item lines extracted",
       "submittal_item_count": 143
     },
     {
-      "document_id": "DOC-9DFA25C672E9",
-      "source_file": "UFGS 26 24 13.pdf",
-      "source_path": "data/raw/specifications/electrical/UFGS 26 24 13.pdf",
+      "document_id": "DOC-43BD131B6624",
+      "source_file": "UFGS_26_24_13_Switchboards.pdf",
+      "source_path": "data/raw/specifications/electrical/UFGS_26_24_13_Switchboards.pdf",
       "status": "items_extracted",
       "page_number": 7,
       "evidence": "SD item lines extracted",
       "submittal_item_count": 109
     },
     {
-      "document_id": "DOC-E6E1BA2834D4",
-      "source_file": "UFGS 26 28 00.00 10.pdf",
-      "source_path": "data/raw/specifications/electrical/UFGS 26 28 00.00 10.pdf",
+      "document_id": "DOC-41F3DBCCC171",
+      "source_file": "UFGS_26_28_00_00_10_Motor_Control_Centers_Switchboards_and_Panelboards.pdf",
+      "source_path": "data/raw/specifications/electrical/UFGS_26_28_00_00_10_Motor_Control_Centers_Switchboards_and_Panelboards.pdf",
       "status": "items_extracted",
       "page_number": 9,
       "evidence": "SD item lines extracted",
       "submittal_item_count": 12
     },
     {
-      "document_id": "DOC-EFBC20215CAB",
-      "source_file": "UFGS 23 03 00.pdf",
-      "source_path": "data/raw/specifications/hvac/UFGS 23 03 00.pdf",
+      "document_id": "DOC-A92515D6716D",
+      "source_file": "UFGS_23_03_00_Basic_Mechanical_Materials_and_Methods.pdf",
+      "source_path": "data/raw/specifications/hvac/UFGS_23_03_00_Basic_Mechanical_Materials_and_Methods.pdf",
       "status": "items_extracted",
       "page_number": 2,
       "evidence": "SD item lines extracted",
       "submittal_item_count": 3
     },
     {
-      "document_id": "DOC-71432808534B",
-      "source_file": "UFGS 23 05 93.pdf",
-      "source_path": "data/raw/specifications/hvac/UFGS 23 05 93.pdf",
+      "document_id": "DOC-FD7C36A6AA1B",
+      "source_file": "UFGS_23_05_93_Testing_Adjusting_and_Balancing_for_HVAC.pdf",
+      "source_path": "data/raw/specifications/hvac/UFGS_23_05_93_Testing_Adjusting_and_Balancing_for_HVAC.pdf",
       "status": "items_extracted",
       "page_number": 12,
       "evidence": "SD item lines extracted",
       "submittal_item_count": 80
     },
     {
-      "document_id": "DOC-3890DD6D57D3",
-      "source_file": "UFGS 23 09 13.pdf",
-      "source_path": "data/raw/specifications/hvac/UFGS 23 09 13.pdf",
+      "document_id": "DOC-20496A90F51B",
+      "source_file": "UFGS_23_09_13_Instrumentation_and_Control_Devices_for_HVAC.pdf",
+      "source_path": "data/raw/specifications/hvac/UFGS_23_09_13_Instrumentation_and_Control_Devices_for_HVAC.pdf",
       "status": "requirements_referenced_elsewhere",
       "page_number": 10,
       "evidence": "Submittal requirements are specified in Section 23 09 00 INSTRUMENTATION AND CONTROL FOR HVAC.",
       "submittal_item_count": 0
     },
     {
-      "document_id": "DOC-28188EDA0BC6",
-      "source_file": "UFGS 23 21 23.pdf",
-      "source_path": "data/raw/specifications/hvac/UFGS 23 21 23.pdf",
+      "document_id": "DOC-B5724365CB76",
+      "source_file": "UFGS_23_21_23_Hydronic_Pumps.pdf",
+      "source_path": "data/raw/specifications/hvac/UFGS_23_21_23_Hydronic_Pumps.pdf",
       "status": "items_extracted",
       "page_number": 7,
       "evidence": "SD item lines extracted",
       "submittal_item_count": 21
     },
     {
-      "document_id": "DOC-FD17EC70CA20",
-      "source_file": "UFGS 23 64 10.pdf",
-      "source_path": "data/raw/specifications/hvac/UFGS 23 64 10.pdf",
+      "document_id": "DOC-DA6ABA3C4B0A",
+      "source_file": "UFGS_23_64_10_Water_Chillers_Vapor_Compression_Type.pdf",
+      "source_path": "data/raw/specifications/hvac/UFGS_23_64_10_Water_Chillers_Vapor_Compression_Type.pdf",
       "status": "items_extracted",
       "page_number": 7,
       "evidence": "SD item lines extracted",
@@ -106,14 +106,14 @@
     }
   ],
   "documents_without_tags": [
-    "data/raw/drawings/E221.pdf",
-    "data/raw/equipment_datasheets/98446676_07_2026_CR_1-64_DB_NEMA_English_online.pdf",
-    "data/raw/equipment_datasheets/CTV-PRC021H-EN_11232026.pdf",
-    "data/raw/equipment_datasheets/three-phase-pad-mounted-compartmental-type-transformer-ca202003en.pdf"
+    "data/raw/drawings/E221_Floor_Plans_Power.pdf",
+    "data/raw/equipment_datasheets/98446676_CR_CRI_CRN_1-64_Vertical_Multistage_Centrifugal_Pumps.pdf",
+    "data/raw/equipment_datasheets/CA202003EN_Three_Phase_Pad_Mounted_Compartmental_Type_Transformer.pdf",
+    "data/raw/equipment_datasheets/CTV-PRC021H-EN_CenTraVac_Water_Cooled_Chillers_Symbio_Controls.pdf"
   ],
   "documents_without_key_specs": [
-    "data/raw/drawings/E221.pdf",
-    "data/raw/drawings/M201.pdf"
+    "data/raw/drawings/E221_Floor_Plans_Power.pdf",
+    "data/raw/drawings/M201_Floor_Plans_Mechanical.pdf"
   ],
   "ocr_pages_skipped": 0
 }

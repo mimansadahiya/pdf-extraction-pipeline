@@ -5,23 +5,23 @@
   "parts": 29,
   "missing_parts": [
     {
-      "source_path": "data/raw/specifications/electrical/UFGS 26 23 00.pdf",
-      "source_file": "UFGS 26 23 00.pdf",
+      "source_path": "data/raw/specifications/electrical/UFGS_26_23_00_Low_Voltage_Switchgear.pdf",
+      "source_file": "UFGS_26_23_00_Low_Voltage_Switchgear.pdf",
       "part_number": 3
     },
     {
-      "source_path": "data/raw/specifications/electrical/UFGS 26 24 13.pdf",
-      "source_file": "UFGS 26 24 13.pdf",
+      "source_path": "data/raw/specifications/electrical/UFGS_26_24_13_Switchboards.pdf",
+      "source_file": "UFGS_26_24_13_Switchboards.pdf",
       "part_number": 3
     },
     {
-      "source_path": "data/raw/specifications/hvac/UFGS 23 09 13.pdf",
-      "source_file": "UFGS 23 09 13.pdf",
+      "source_path": "data/raw/specifications/hvac/UFGS_23_09_13_Instrumentation_and_Control_Devices_for_HVAC.pdf",
+      "source_file": "UFGS_23_09_13_Instrumentation_and_Control_Devices_for_HVAC.pdf",
       "part_number": 3
     },
     {
-      "source_path": "data/raw/specifications/hvac/UFGS 23 21 23.pdf",
-      "source_file": "UFGS 23 21 23.pdf",
+      "source_path": "data/raw/specifications/hvac/UFGS_23_21_23_Hydronic_Pumps.pdf",
+      "source_file": "UFGS_23_21_23_Hydronic_Pumps.pdf",
       "part_number": 3
     }
   ],

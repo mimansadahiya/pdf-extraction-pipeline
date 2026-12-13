@@ -171,16 +171,17 @@ def check_gold_lineage():
 
 def check_charts():
     required = {
-        "assets/bronze_summary.png",
-        "assets/silver_summary.png",
-        "assets/gold_summary.png",
+        "docs/images/submittals_by_category.png",
+        "docs/images/spec_parts_found.png",
+        "docs/images/key_spec_evidence_by_pdf.png",
+        "docs/images/big_numbers.png",
     }
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     links = set(re.findall(r"!\[[^\]]*\]\(([^)]+)\)", readme))
     missing_files = sorted(link for link in required if not (ROOT / link).is_file())
     missing_links = sorted(required - links)
     passed = not missing_files and not missing_links
-    details = "all three PNGs exist and are linked in README.md"
+    details = "all four PNGs exist and are linked in README.md"
     if not passed:
         details = f"missing files={missing_files}; missing README links={missing_links}"
     report("Charts and README links", passed, details)

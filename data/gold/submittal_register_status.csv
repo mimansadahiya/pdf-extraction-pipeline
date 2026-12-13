@@ -1,12 +1,12 @@
 document_id,source_file,source_path,status,page_number,evidence,submittal_item_count
-DOC-428F9568DC93,UFGS 03 01 00.pdf,data/raw/specifications/concrete/UFGS 03 01 00.pdf,items_extracted,9,SD item lines extracted,33
-DOC-D332BCD0EDA4,UFGS 03 30 00.pdf,data/raw/specifications/concrete/UFGS 03 30 00.pdf,items_extracted,15,SD item lines extracted,95
-DOC-EE064DC7E291,UFGS 26 12 19.pdf,data/raw/specifications/electrical/UFGS 26 12 19.pdf,items_extracted,10,SD item lines extracted,50
-DOC-0DFC8E50C5F7,UFGS 26 23 00.pdf,data/raw/specifications/electrical/UFGS 26 23 00.pdf,items_extracted,8,SD item lines extracted,143
-DOC-9DFA25C672E9,UFGS 26 24 13.pdf,data/raw/specifications/electrical/UFGS 26 24 13.pdf,items_extracted,7,SD item lines extracted,109
-DOC-E6E1BA2834D4,UFGS 26 28 00.00 10.pdf,data/raw/specifications/electrical/UFGS 26 28 00.00 10.pdf,items_extracted,9,SD item lines extracted,12
-DOC-EFBC20215CAB,UFGS 23 03 00.pdf,data/raw/specifications/hvac/UFGS 23 03 00.pdf,items_extracted,2,SD item lines extracted,3
-DOC-71432808534B,UFGS 23 05 93.pdf,data/raw/specifications/hvac/UFGS 23 05 93.pdf,items_extracted,12,SD item lines extracted,80
-DOC-3890DD6D57D3,UFGS 23 09 13.pdf,data/raw/specifications/hvac/UFGS 23 09 13.pdf,requirements_referenced_elsewhere,10,Submittal requirements are specified in Section 23 09 00 INSTRUMENTATION AND CONTROL FOR HVAC.,0
-DOC-28188EDA0BC6,UFGS 23 21 23.pdf,data/raw/specifications/hvac/UFGS 23 21 23.pdf,items_extracted,7,SD item lines extracted,21
-DOC-FD17EC70CA20,UFGS 23 64 10.pdf,data/raw/specifications/hvac/UFGS 23 64 10.pdf,items_extracted,7,SD item lines extracted,26
+DOC-6C4B4CB662F8,UFGS_03_01_00_Rehabilitation_of_Concrete.pdf,data/raw/specifications/concrete/UFGS_03_01_00_Rehabilitation_of_Concrete.pdf,items_extracted,9,SD item lines extracted,33
+DOC-28F5E0A94C76,UFGS_03_30_00_Cast_In_Place_Concrete.pdf,data/raw/specifications/concrete/UFGS_03_30_00_Cast_In_Place_Concrete.pdf,items_extracted,15,SD item lines extracted,95
+DOC-9FE201560874,UFGS_26_12_19_Pad_Mounted_Liquid_Filled_Medium_Voltage_Transformers.pdf,data/raw/specifications/electrical/UFGS_26_12_19_Pad_Mounted_Liquid_Filled_Medium_Voltage_Transformers.pdf,items_extracted,10,SD item lines extracted,50
+DOC-9DA67A095D8A,UFGS_26_23_00_Low_Voltage_Switchgear.pdf,data/raw/specifications/electrical/UFGS_26_23_00_Low_Voltage_Switchgear.pdf,items_extracted,8,SD item lines extracted,143
+DOC-43BD131B6624,UFGS_26_24_13_Switchboards.pdf,data/raw/specifications/electrical/UFGS_26_24_13_Switchboards.pdf,items_extracted,7,SD item lines extracted,109
+DOC-41F3DBCCC171,UFGS_26_28_00_00_10_Motor_Control_Centers_Switchboards_and_Panelboards.pdf,data/raw/specifications/electrical/UFGS_26_28_00_00_10_Motor_Control_Centers_Switchboards_and_Panelboards.pdf,items_extracted,9,SD item lines extracted,12
+DOC-A92515D6716D,UFGS_23_03_00_Basic_Mechanical_Materials_and_Methods.pdf,data/raw/specifications/hvac/UFGS_23_03_00_Basic_Mechanical_Materials_and_Methods.pdf,items_extracted,2,SD item lines extracted,3
+DOC-FD7C36A6AA1B,UFGS_23_05_93_Testing_Adjusting_and_Balancing_for_HVAC.pdf,data/raw/specifications/hvac/UFGS_23_05_93_Testing_Adjusting_and_Balancing_for_HVAC.pdf,items_extracted,12,SD item lines extracted,80
+DOC-20496A90F51B,UFGS_23_09_13_Instrumentation_and_Control_Devices_for_HVAC.pdf,data/raw/specifications/hvac/UFGS_23_09_13_Instrumentation_and_Control_Devices_for_HVAC.pdf,requirements_referenced_elsewhere,10,Submittal requirements are specified in Section 23 09 00 INSTRUMENTATION AND CONTROL FOR HVAC.,0
+DOC-B5724365CB76,UFGS_23_21_23_Hydronic_Pumps.pdf,data/raw/specifications/hvac/UFGS_23_21_23_Hydronic_Pumps.pdf,items_extracted,7,SD item lines extracted,21
+DOC-DA6ABA3C4B0A,UFGS_23_64_10_Water_Chillers_Vapor_Compression_Type.pdf,data/raw/specifications/hvac/UFGS_23_64_10_Water_Chillers_Vapor_Compression_Type.pdf,items_extracted,7,SD item lines extracted,26
