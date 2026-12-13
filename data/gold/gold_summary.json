@@ -1,0 +1,119 @@
+{
+  "submittal_rows": 572,
+  "missing_registers": [],
+  "equipment_documents": 6,
+  "tag_candidates": 21,
+  "key_spec_lines": 903,
+  "register_status": [
+    {
+      "document_id": "DOC-428F9568DC93",
+      "source_file": "UFGS 03 01 00.pdf",
+      "source_path": "data/raw/specifications/concrete/UFGS 03 01 00.pdf",
+      "status": "items_extracted",
+      "page_number": 9,
+      "evidence": "SD item lines extracted",
+      "submittal_item_count": 33
+    },
+    {
+      "document_id": "DOC-D332BCD0EDA4",
+      "source_file": "UFGS 03 30 00.pdf",
+      "source_path": "data/raw/specifications/concrete/UFGS 03 30 00.pdf",
+      "status": "items_extracted",
+      "page_number": 15,
+      "evidence": "SD item lines extracted",
+      "submittal_item_count": 95
+    },
+    {
+      "document_id": "DOC-EE064DC7E291",
+      "source_file": "UFGS 26 12 19.pdf",
+      "source_path": "data/raw/specifications/electrical/UFGS 26 12 19.pdf",
+      "status": "items_extracted",
+      "page_number": 10,
+      "evidence": "SD item lines extracted",
+      "submittal_item_count": 50
+    },
+    {
+      "document_id": "DOC-0DFC8E50C5F7",
+      "source_file": "UFGS 26 23 00.pdf",
+      "source_path": "data/raw/specifications/electrical/UFGS 26 23 00.pdf",
+      "status": "items_extracted",
+      "page_number": 8,
+      "evidence": "SD item lines extracted",
+      "submittal_item_count": 143
+    },
+    {
+      "document_id": "DOC-9DFA25C672E9",
+      "source_file": "UFGS 26 24 13.pdf",
+      "source_path": "data/raw/specifications/electrical/UFGS 26 24 13.pdf",
+      "status": "items_extracted",
+      "page_number": 7,
+      "evidence": "SD item lines extracted",
+      "submittal_item_count": 109
+    },
+    {
+      "document_id": "DOC-E6E1BA2834D4",
+      "source_file": "UFGS 26 28 00.00 10.pdf",
+      "source_path": "data/raw/specifications/electrical/UFGS 26 28 00.00 10.pdf",
+      "status": "items_extracted",
+      "page_number": 9,
+      "evidence": "SD item lines extracted",
+      "submittal_item_count": 12
+    },
+    {
+      "document_id": "DOC-EFBC20215CAB",
+      "source_file": "UFGS 23 03 00.pdf",
+      "source_path": "data/raw/specifications/hvac/UFGS 23 03 00.pdf",
+      "status": "items_extracted",
+      "page_number": 2,
+      "evidence": "SD item lines extracted",
+      "submittal_item_count": 3
+    },
+    {
+      "document_id": "DOC-71432808534B",
+      "source_file": "UFGS 23 05 93.pdf",
+      "source_path": "data/raw/specifications/hvac/UFGS 23 05 93.pdf",
+      "status": "items_extracted",
+      "page_number": 12,
+      "evidence": "SD item lines extracted",
+      "submittal_item_count": 80
+    },
+    {
+      "document_id": "DOC-3890DD6D57D3",
+      "source_file": "UFGS 23 09 13.pdf",
+      "source_path": "data/raw/specifications/hvac/UFGS 23 09 13.pdf",
+      "status": "requirements_referenced_elsewhere",
+      "page_number": 10,
+      "evidence": "Submittal requirements are specified in Section 23 09 00 INSTRUMENTATION AND CONTROL FOR HVAC.",
+      "submittal_item_count": 0
+    },
+    {
+      "document_id": "DOC-28188EDA0BC6",
+      "source_file": "UFGS 23 21 23.pdf",
+      "source_path": "data/raw/specifications/hvac/UFGS 23 21 23.pdf",
+      "status": "items_extracted",
+      "page_number": 7,
+      "evidence": "SD item lines extracted",
+      "submittal_item_count": 21
+    },
+    {
+      "document_id": "DOC-FD17EC70CA20",
+      "source_file": "UFGS 23 64 10.pdf",
+      "source_path": "data/raw/specifications/hvac/UFGS 23 64 10.pdf",
+      "status": "items_extracted",
+      "page_number": 7,
+      "evidence": "SD item lines extracted",
+      "submittal_item_count": 26
+    }
+  ],
+  "documents_without_tags": [
+    "data/raw/drawings/E221.pdf",
+    "data/raw/equipment_datasheets/98446676_07_2026_CR_1-64_DB_NEMA_English_online.pdf",
+    "data/raw/equipment_datasheets/CTV-PRC021H-EN_11232026.pdf",
+    "data/raw/equipment_datasheets/three-phase-pad-mounted-compartmental-type-transformer-ca202003en.pdf"
+  ],
+  "documents_without_key_specs": [
+    "data/raw/drawings/E221.pdf",
+    "data/raw/drawings/M201.pdf"
+  ],
+  "ocr_pages_skipped": 0
+}

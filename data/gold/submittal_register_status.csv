@@ -1,0 +1,12 @@
+document_id,source_file,source_path,status,page_number,evidence,submittal_item_count
+DOC-428F9568DC93,UFGS 03 01 00.pdf,data/raw/specifications/concrete/UFGS 03 01 00.pdf,items_extracted,9,SD item lines extracted,33
+DOC-D332BCD0EDA4,UFGS 03 30 00.pdf,data/raw/specifications/concrete/UFGS 03 30 00.pdf,items_extracted,15,SD item lines extracted,95
+DOC-EE064DC7E291,UFGS 26 12 19.pdf,data/raw/specifications/electrical/UFGS 26 12 19.pdf,items_extracted,10,SD item lines extracted,50
+DOC-0DFC8E50C5F7,UFGS 26 23 00.pdf,data/raw/specifications/electrical/UFGS 26 23 00.pdf,items_extracted,8,SD item lines extracted,143
+DOC-9DFA25C672E9,UFGS 26 24 13.pdf,data/raw/specifications/electrical/UFGS 26 24 13.pdf,items_extracted,7,SD item lines extracted,109
+DOC-E6E1BA2834D4,UFGS 26 28 00.00 10.pdf,data/raw/specifications/electrical/UFGS 26 28 00.00 10.pdf,items_extracted,9,SD item lines extracted,12
+DOC-EFBC20215CAB,UFGS 23 03 00.pdf,data/raw/specifications/hvac/UFGS 23 03 00.pdf,items_extracted,2,SD item lines extracted,3
+DOC-71432808534B,UFGS 23 05 93.pdf,data/raw/specifications/hvac/UFGS 23 05 93.pdf,items_extracted,12,SD item lines extracted,80
+DOC-3890DD6D57D3,UFGS 23 09 13.pdf,data/raw/specifications/hvac/UFGS 23 09 13.pdf,requirements_referenced_elsewhere,10,Submittal requirements are specified in Section 23 09 00 INSTRUMENTATION AND CONTROL FOR HVAC.,0
+DOC-28188EDA0BC6,UFGS 23 21 23.pdf,data/raw/specifications/hvac/UFGS 23 21 23.pdf,items_extracted,7,SD item lines extracted,21
+DOC-FD17EC70CA20,UFGS 23 64 10.pdf,data/raw/specifications/hvac/UFGS 23 64 10.pdf,items_extracted,7,SD item lines extracted,26

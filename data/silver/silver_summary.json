@@ -1,0 +1,32 @@
+{
+  "bronze_pages": 746,
+  "clean_pages": 746,
+  "ocr_pages": 0,
+  "parts": 29,
+  "missing_parts": [
+    {
+      "source_path": "data/raw/specifications/electrical/UFGS 26 23 00.pdf",
+      "source_file": "UFGS 26 23 00.pdf",
+      "part_number": 3
+    },
+    {
+      "source_path": "data/raw/specifications/electrical/UFGS 26 24 13.pdf",
+      "source_file": "UFGS 26 24 13.pdf",
+      "part_number": 3
+    },
+    {
+      "source_path": "data/raw/specifications/hvac/UFGS 23 09 13.pdf",
+      "source_file": "UFGS 23 09 13.pdf",
+      "part_number": 3
+    },
+    {
+      "source_path": "data/raw/specifications/hvac/UFGS 23 21 23.pdf",
+      "source_file": "UFGS 23 21 23.pdf",
+      "part_number": 3
+    }
+  ],
+  "tables": 5579,
+  "cells_written": 39034,
+  "blank_cells": 27745,
+  "zero_table_sources": []
+}
