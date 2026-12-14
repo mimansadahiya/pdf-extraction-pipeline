@@ -1,2 +1,18 @@
 document_id,filename,document_type,discipline,source,file_path
-DOC-001,M600_HVAC_Schedules.pdf,Drawing,HVAC,Public drawing set,data/raw/drawings/M600_HVAC_Schedules.pdf
+DOC-F0733D6A1CE9,E221_Floor_Plans_Power.pdf,Drawing,Electrical,Maplewood Public Library bid drawing set; exact public URL not recorded,data/raw/drawings/E221_Floor_Plans_Power.pdf
+DOC-D056A98BE3EF,M201_Floor_Plans_Mechanical.pdf,Drawing,HVAC,Maplewood Public Library bid drawing set; exact public URL not recorded,data/raw/drawings/M201_Floor_Plans_Mechanical.pdf
+DOC-67E4549BB1DE,M600_HVAC_Schedules.pdf,Drawing,HVAC,Maplewood Public Library bid drawing set; exact public URL not recorded,data/raw/drawings/M600_HVAC_Schedules.pdf
+DOC-BFB5CD73BA4A,98446676_CR_CRI_CRN_1-64_Vertical_Multistage_Centrifugal_Pumps.pdf,Equipment datasheet,HVAC,Grundfos public pump data booklet; exact source URL not recorded,data/raw/equipment_datasheets/98446676_CR_CRI_CRN_1-64_Vertical_Multistage_Centrifugal_Pumps.pdf
+DOC-7D7B82A14FE8,CA202003EN_Three_Phase_Pad_Mounted_Compartmental_Type_Transformer.pdf,Equipment datasheet,Electrical,Eaton public catalog PDF; exact source URL not recorded,data/raw/equipment_datasheets/CA202003EN_Three_Phase_Pad_Mounted_Compartmental_Type_Transformer.pdf
+DOC-EC79CED545F5,CTV-PRC021H-EN_CenTraVac_Water_Cooled_Chillers_Symbio_Controls.pdf,Equipment datasheet,HVAC,Trane public product catalog PDF; exact source URL not recorded,data/raw/equipment_datasheets/CTV-PRC021H-EN_CenTraVac_Water_Cooled_Chillers_Symbio_Controls.pdf
+DOC-6C4B4CB662F8,UFGS_03_01_00_Rehabilitation_of_Concrete.pdf,Specification,Concrete,WBDG UFGS library; exact PDF URL not recorded,data/raw/specifications/concrete/UFGS_03_01_00_Rehabilitation_of_Concrete.pdf
+DOC-28F5E0A94C76,UFGS_03_30_00_Cast_In_Place_Concrete.pdf,Specification,Concrete,WBDG UFGS library; exact PDF URL not recorded,data/raw/specifications/concrete/UFGS_03_30_00_Cast_In_Place_Concrete.pdf
+DOC-9FE201560874,UFGS_26_12_19_Pad_Mounted_Liquid_Filled_Medium_Voltage_Transformers.pdf,Specification,Electrical,WBDG UFGS library; exact PDF URL not recorded,data/raw/specifications/electrical/UFGS_26_12_19_Pad_Mounted_Liquid_Filled_Medium_Voltage_Transformers.pdf
+DOC-9DA67A095D8A,UFGS_26_23_00_Low_Voltage_Switchgear.pdf,Specification,Electrical,WBDG UFGS library; exact PDF URL not recorded,data/raw/specifications/electrical/UFGS_26_23_00_Low_Voltage_Switchgear.pdf
+DOC-43BD131B6624,UFGS_26_24_13_Switchboards.pdf,Specification,Electrical,WBDG UFGS library; exact PDF URL not recorded,data/raw/specifications/electrical/UFGS_26_24_13_Switchboards.pdf
+DOC-41F3DBCCC171,UFGS_26_28_00_00_10_Motor_Control_Centers_Switchboards_and_Panelboards.pdf,Specification,Electrical,WBDG UFGS library; exact PDF URL not recorded,data/raw/specifications/electrical/UFGS_26_28_00_00_10_Motor_Control_Centers_Switchboards_and_Panelboards.pdf
+DOC-A92515D6716D,UFGS_23_03_00_Basic_Mechanical_Materials_and_Methods.pdf,Specification,HVAC,WBDG UFGS library; exact PDF URL not recorded,data/raw/specifications/hvac/UFGS_23_03_00_Basic_Mechanical_Materials_and_Methods.pdf
+DOC-FD7C36A6AA1B,UFGS_23_05_93_Testing_Adjusting_and_Balancing_for_HVAC.pdf,Specification,HVAC,WBDG UFGS library; exact PDF URL not recorded,data/raw/specifications/hvac/UFGS_23_05_93_Testing_Adjusting_and_Balancing_for_HVAC.pdf
+DOC-20496A90F51B,UFGS_23_09_13_Instrumentation_and_Control_Devices_for_HVAC.pdf,Specification,HVAC,WBDG UFGS library; exact PDF URL not recorded,data/raw/specifications/hvac/UFGS_23_09_13_Instrumentation_and_Control_Devices_for_HVAC.pdf
+DOC-B5724365CB76,UFGS_23_21_23_Hydronic_Pumps.pdf,Specification,HVAC,WBDG UFGS library; exact PDF URL not recorded,data/raw/specifications/hvac/UFGS_23_21_23_Hydronic_Pumps.pdf
+DOC-DA6ABA3C4B0A,UFGS_23_64_10_Water_Chillers_Vapor_Compression_Type.pdf,Specification,HVAC,WBDG UFGS library; exact PDF URL not recorded,data/raw/specifications/hvac/UFGS_23_64_10_Water_Chillers_Vapor_Compression_Type.pdf
